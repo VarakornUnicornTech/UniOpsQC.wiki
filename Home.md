@@ -1,14 +1,20 @@
-Welcome to the unicorn_roundtable_framework_repo wiki!
 # RoundTable Framework — Wiki
 
 Welcome to the RoundTable Framework wiki!
 
-## Quick Links
+## English
 
 - [Getting Started](Getting-Started)
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 - [Customization Guide](Customization-Guide)
+
+## ภาษาไทย
+
+- [เริ่มต้นใช้งาน](Getting-Started-TH)
+- [คำถามที่พบบ่อย](FAQ-TH)
+- [แก้ปัญหา](Troubleshooting-TH)
+- [คู่มือปรับแต่ง](Customization-Guide-TH)
 
 ## Need Help?
 
